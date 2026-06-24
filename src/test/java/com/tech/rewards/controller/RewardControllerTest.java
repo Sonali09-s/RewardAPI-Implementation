@@ -16,7 +16,6 @@ import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMock
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.web.servlet.MockMvc;
 
-import com.tech.rewards.controller.RewardController;
 import com.tech.rewards.entity.Customer;
 import com.tech.rewards.entity.Transaction;
 import com.tech.rewards.repository.CustomerRepository;

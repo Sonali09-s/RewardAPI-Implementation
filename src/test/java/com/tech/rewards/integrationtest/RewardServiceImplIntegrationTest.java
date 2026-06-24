@@ -37,7 +37,6 @@ import jakarta.transaction.Transactional;
  */
 
 @SpringBootTest
-@ActiveProfiles("test")
 @Transactional
 public class RewardServiceImplIntegrationTest {
 
