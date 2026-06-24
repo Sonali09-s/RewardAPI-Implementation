@@ -1,0 +1,20 @@
+# Maven build folder
+target/
+
+# STS / Eclipse metadata
+.classpath
+.project
+.settings/
+.factorypath
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
